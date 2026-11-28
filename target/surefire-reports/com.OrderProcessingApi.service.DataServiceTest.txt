@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.OrderProcessingApi.service.DataServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.153 s -- in com.OrderProcessingApi.service.DataServiceTest
